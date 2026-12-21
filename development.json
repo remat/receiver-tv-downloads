@@ -1,10 +1,10 @@
 {
   "packageName": "de.receivertv.player",
   "channel": "development",
-  "versionCode": 18,
-  "versionName": "1.1.16",
-  "size": 139967,
-  "sha256": "307f57e2a1380cf74b54a0f0098f591afb722408b0e4f82cac8fb21d4ef369dd",
-  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/dev-18/Receiver-TV-release.apk",
-  "notes": "Software-Update / Software update: Receiver TV 1.1.16"
+  "versionCode": 19,
+  "versionName": "1.1.17",
+  "size": 148159,
+  "sha256": "6664113bef64fe85ad8417510bdd53d6a95943eb7ee6d269a894a958eaaa8b10",
+  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/dev-19/Receiver-TV-release.apk",
+  "notes": "Software-Update / Software update: Receiver TV 1.1.17"
 }
