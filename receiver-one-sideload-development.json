@@ -1,0 +1,10 @@
+{
+  "packageName": "com.receiverone.tv.sideload",
+  "channel": "development",
+  "versionCode": 50,
+  "versionName": "1.2.19",
+  "size": 4494942,
+  "sha256": "06e2906b5783226faba4380456412fe8718c5e36caf93e44ead24c635548023a",
+  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/receiver-one-dev-50/receiver-one-tv-sideload-release.apk",
+  "notes": "Software-Update / Software update: Receiver One 1.2.19\nNeue Sideload-Paket-ID: separat installieren, alte App behalten und manuell einrichten. / New Sideload package ID: install separately, keep the old app and configure manually."
+}
