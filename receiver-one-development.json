@@ -1,10 +1,10 @@
 {
   "packageName": "com.receiverone.tv.dev",
   "channel": "development",
-  "versionCode": 48,
-  "versionName": "1.2.17",
-  "size": 4466326,
-  "sha256": "91b8b257281d7a37a1a03462161283890da4309bacb027ded5ffa5fc0d55ffe9",
-  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/receiver-one-dev-48/receiver-one-tv-sideload-release.apk",
-  "notes": "Software-Update / Software update: Receiver One 1.2.17"
+  "versionCode": 49,
+  "versionName": "1.2.18",
+  "size": 4494942,
+  "sha256": "5dcee6cefa950186b33095d256280b2b4f1950d49801790d2a91f8df0698181b",
+  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/receiver-one-dev-49/receiver-one-tv-sideload-release.apk",
+  "notes": "Software-Update / Software update: Receiver One 1.2.18"
 }
