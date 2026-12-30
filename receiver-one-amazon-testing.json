@@ -1,11 +1,11 @@
 {
   "packageName": "com.receiverone.tv",
   "channel": "amazon-testing",
-  "versionCode": 60,
-  "versionName": "1.2.29",
-  "size": 4565116,
-  "sha256": "9cbb7c142edb2746ef53085982a9100ec06c508318a6237282e52a5b68323494",
+  "versionCode": 61,
+  "versionName": "1.2.30",
+  "size": 4569212,
+  "sha256": "74ceb6a4daf3706206d918ad7f910e453eaaa923a250aa1e4cff2ec8f4995fa8",
   "certificateSha256": "ffac459ad90a15c1c3b4341466e38524678b2df3b24891acc569ba178d84e551",
-  "sourceCommit": "5d30c4c0665c36e2b6b4756db6eecd3d7f4a268f",
-  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/receiver-one-amazon-test-60/receiver-one-tv-amazon-test.apk"
+  "sourceCommit": "4b4685e8c28406c862414ad4c6f0f0b728f16f03",
+  "apkUrl": "https://github.com/remat/receiver-tv-downloads/releases/download/receiver-one-amazon-test-61/receiver-one-tv-amazon-test.apk"
 }
